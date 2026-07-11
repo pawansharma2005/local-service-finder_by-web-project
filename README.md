@@ -1,1 +1,1 @@
-# local-service-finder_by-web-project
+Local Service Finder is a web application that helps users quickly find trusted local service providers such as electricians, plumbers, carpenters, cleaners, mechanics, and more. Users can search for services by category and location, view provider details, and easily connect with professionals nearby. The platform is designed to make finding reliable local services simple, fast, and convenient.
